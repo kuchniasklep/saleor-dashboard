@@ -4,7 +4,7 @@ import { StrikethroughIcon } from "@dashboard/icons/StrikethroughIcon";
 import { type ToolConstructable, type ToolSettings } from "@editorjs/editorjs";
 import Embed from "@editorjs/embed";
 import Header from "@editorjs/header";
-import List from "@editorjs/list";
+import EditorjsList from "@editorjs/list";
 import Paragraph from "@editorjs/paragraph";
 import Quote from "@editorjs/quote";
 import ImageTool from "@editorjs/image";
@@ -25,7 +25,7 @@ export const tools = (): Record<string, ToolConstructable | ToolSettings> => ({
     inlineToolbar,
   },
   list: {
-    class: List,
+    class: EditorjsList,
     inlineToolbar,
   },
   quote: {
