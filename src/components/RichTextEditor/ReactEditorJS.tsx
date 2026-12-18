@@ -7,7 +7,7 @@ import Paragraph from "@editorjs/paragraph";
 import { type EditorCore, type Props as ReactEditorJSProps } from "@react-editor-js/core";
 import { useEffect, useRef } from "react";
 
-import { convertEditorJSListBlocks } from "./utils";
+//import { convertEditorJSListBlocks } from "./utils";
 
 // Source of @react-editor-js
 class ClientEditorCore implements EditorCore {
@@ -36,7 +36,8 @@ class ClientEditorCore implements EditorCore {
   public async save() {
     await this._editorJS.isReady;
 
-    return convertEditorJSListBlocks(await this._editorJS.save());
+    return this._editorJS.save();
+    //return convertEditorJSListBlocks(await this._editorJS.save());
   }
 
   public async destroy() {
